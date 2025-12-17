@@ -9,12 +9,12 @@ The model predicts the most probable next word for a given input text sequence a
 
 ## 🔥 Features
 
-- 🔮 Predicts the **next word** based on input text
-- 🧠 Trained using **LSTM with Early Stopping**
-- 📚 Dataset based on **Shakespeare’s Hamlet**
-- 🎛️ Interactive **Streamlit web application**
-- ⚡ Fast and lightweight inference using a saved `.h5` model
-- 📈 Clean preprocessing with tokenizer persistence
+- Predicts the **next word** based on input text
+- Trained using **LSTM with Early Stopping**
+- Dataset based on **Shakespeare’s Hamlet**
+- Interactive **Streamlit web application**
+- Fast and lightweight inference using a saved `.h5` model
+- Clean preprocessing with tokenizer persistence
 
 ---
 
@@ -106,7 +106,7 @@ http://localhost:8501
 
 ---
 
-## ✨ Sample Input & Output
+## Sample Input & Output
 
 **Input:**
 
@@ -134,11 +134,11 @@ be
 
 ## 🚀 Future Enhancements
 
-* 🔁 Multi-word prediction
-* 📚 Larger and diverse datasets
-* 🤖 Transformer-based language models
-* 🌐 Cloud deployment (AWS / HuggingFace Spaces)
-* 📱 Mobile-friendly UI
+* Multi-word prediction
+* Larger and diverse datasets
+* Transformer-based language models
+* Cloud deployment (AWS / HuggingFace Spaces)
+* Mobile-friendly UI
 
 ---
 
